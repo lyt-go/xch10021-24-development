@@ -29,3 +29,5 @@ class EntryPayload(BaseModel):
 class ActionPayload(BaseModel):
     action: str
     remark: str | None = None
+    # 需要补充业务信息的动作（如填写实地核查地点）从这里取值。
+    values: dict[str, Any] = Field(default_factory=dict)

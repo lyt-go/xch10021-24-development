@@ -251,3 +251,20 @@ h2 {
     max-height: 90dvh;
   }
 }
+
+/* 来源纠正回执与巡查关联提示 */
+.notice-bar {
+  margin: 12px 0;
+  padding: 10px 14px;
+  border-left: 4px solid #175849;
+  background: #e7f0e9;
+  border-radius: 6px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.action-hint {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}

@@ -13,6 +13,9 @@ from app.services.meteorological_obs import MeteorologicalObsService
 from app.services.current_measure import CurrentMeasureService
 from app.services.biodiversity_index import BiodiversityIndexService
 from app.services.pollution_source import PollutionSourceService
+from app.services.source_correction import SourceCorrectionService
+from app.services.red_tide_task import RedTideTaskService
+from app.services.red_tide_patrol import RedTidePatrolService
 from app.services.habitat_map import HabitatMapService
 from app.services.equipment_deploy import EquipmentDeployService
 from app.services.data_calibration import DataCalibrationService
@@ -33,6 +36,9 @@ SERVICES: dict[str, BaseModuleService] = {
     "current_measure": CurrentMeasureService(),
     "biodiversity_index": BiodiversityIndexService(),
     "pollution_source": PollutionSourceService(),
+    "source_correction": SourceCorrectionService(),
+    "red_tide_task": RedTideTaskService(),
+    "red_tide_patrol": RedTidePatrolService(),
     "habitat_map": HabitatMapService(),
     "equipment_deploy": EquipmentDeployService(),
     "data_calibration": DataCalibrationService(),
